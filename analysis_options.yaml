@@ -1,0 +1,44 @@
+# This file configures the analyzer for the CareerCoach app.
+
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Avoid print statements in production code
+    avoid_print: true
+    
+    # Prefer const constructors
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    
+    # Avoid unnecessary containers
+    avoid_unnecessary_containers: true
+    
+    # Use sized box for whitespace
+    sized_box_for_whitespace: true
+    
+    # Prefer single quotes
+    prefer_single_quotes: true
+    
+    # Always declare return types
+    always_declare_return_types: true
+    
+    # Avoid empty else statements
+    avoid_empty_else: true
+    
+    # Prefer final locals
+    prefer_final_locals: true
+    
+    # Sort child properties last
+    sort_child_properties_last: true
+
+analyzer:
+  errors:
+    # Treat missing returns as errors
+    missing_return: error
+    
+    # Treat unused locals as warnings
+    unused_local_variable: warning
+    
+    # Treat dead code as info
+    dead_code: info
